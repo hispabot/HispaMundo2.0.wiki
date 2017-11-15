@@ -1,4 +1,6 @@
 En caso de la acción se aceptada, esta va a recibir un estatus cada cierto tiempo.
+
+
 Nombre |Tipo de Dato |Tamaño en bytes|Descripción
 -------|--------------|----------------|------------
 Tipo Mensaje|  ALFA|1|"P" Indica el tipo de mensaje.
